@@ -1,0 +1,8 @@
+{
+  "build": {
+	"dockerfile": "Dockerfile",
+	"context": ".."
+  },
+  "postCreateCommand": "dotnet restore",
+  "forwardPorts": [3000]
+}
